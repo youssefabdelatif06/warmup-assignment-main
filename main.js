@@ -1,8 +1,8 @@
 const fs = require("fs");
 
-// ============================================================
+// =====================================================
 // Function 1: getShiftDuration(startTime, endTime)
-// startTime: (typeof string) formatted as hh:mm:ss am or hh:mm:ss pm
+// startTime: (typeof string) formatted as hh:mm:ss am or hh:mm:s pm
 // endTime: (typeof string) formatted as hh:mm:ss am or hh:mm:ss pm
 // Returns: string formatted as h:mm:ss
 // ============================================================
